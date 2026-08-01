@@ -1,0 +1,28 @@
+# Credentials
+.env
+
+# Virtual environment
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Generated data (regenerate with generate_data.py)
+data/sales.duckdb
+
+# Runtime-generated outputs
+outputs/
+
+# Eval results (optional: remove this line if you DO want to commit it as evidence)
+# tests/eval_results.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
